@@ -45,6 +45,9 @@ fun Counter(modifier: Modifier){
         horizontalAlignment = Alignment.CenterHorizontally
     ) {
         Text(
+            text ="This   is couter"
+        )
+        Text(
             text = "Count $count",
             style = MaterialTheme.typography.displayMedium
         )
